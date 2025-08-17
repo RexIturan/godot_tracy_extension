@@ -1,0 +1,13 @@
+﻿
+# scons
+.scons_cache/
+.sconsign.dblite
+
+# build
+build/
+demo/addons/
+include/*.obj
+
+# ide
+.idea
+/vc140.pdb

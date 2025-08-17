@@ -1,0 +1,10 @@
+[configuration]
+
+entry_symbol = "godot_tracy_plugin_entry"
+compatibility_minimum = "4.4"
+reloadable = true
+
+[libraries]
+
+windows.x86_64.single.debug =   "res://addons/GodotTracyPlugin/libGodotTracyPlugin.windows.template_debug.x86_64.dll"
+windows.x86_64.single.release = "res://addons/GodotTracyPlugin/libGodotTracyPlugin.windows.template_release.x86_64.dll"
